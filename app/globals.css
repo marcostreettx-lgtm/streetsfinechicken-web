@@ -1,11 +1,13 @@
-/* Street's Fine Chicken. Every color here comes from the current site's code or the logo
-   files (see docs/PLAN.md, "Brand"). Do not add new colors. */
+/* Street's Fine Chicken. Every color here comes from the current site's code, the logo
+   (Dec 2026 menu) or the brand illustration files (see docs/PLAN.md, "Brand"). Do not add new colors. */
 :root {
   --blue: #255e76;        /* main brand blue: buttons, banners, theme color */
   --blue-hover: #1d4b5e;  /* Order Now hover on the current site */
   --blue-deep: #193f4f;   /* darker accent in the current theme */
   --gold: #cb9038;        /* button outlines and accents */
-  --gold-logo: #d6912a;   /* gold in the logo and rooster illustration */
+  --gold-logo: #d6912a;   /* gold in the brand illustrations */
+  --logo-blue: #2e5775;   /* wordmark blue in the Dec 2026 menu logo */
+  --rooster-red: #b04b34; /* rooster red in the Dec 2026 menu logo */
   --gold-light: #dbb275;
   --gold-dark: #a5742b;
   --text: #333333;        /* body text */
@@ -60,9 +62,7 @@ h3 { font-size: 1.25rem; margin: 0; }
 .site-header { position: sticky; top: 0; z-index: 20; background: var(--white); border-bottom: 1px solid #e0e0e0; }
 .header-inner { display: flex; align-items: center; gap: 1.5rem; min-height: 72px; position: relative; }
 .logo { display: flex; align-items: center; gap: .6rem; text-decoration: none; color: var(--blue); flex-shrink: 0; }
-.logo img { width: 44px; height: 44px; }
-.logo-word { font-family: var(--serif); font-size: 1.35rem; line-height: 1; white-space: nowrap; }
-.logo-word em { font-style: normal; color: var(--blue); }
+.logo img { width: auto; height: 46px; display: block; }
 .nav { display: none; list-style: none; margin: 0 0 0 auto; padding: 0; gap: 1.5rem; }
 .nav a { color: var(--text); text-decoration: none; font-size: .82rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
 .nav a:hover { color: var(--blue); }
@@ -78,8 +78,7 @@ h3 { font-size: 1.25rem; margin: 0; }
 .nav-mobile li a:hover { background: #f5f5f5; color: var(--blue); }
 @media (min-width: 980px) { .nav-mobile { display: none; } }
 @media (max-width: 520px) {
-  .logo-word { font-size: 1.1rem; }
-  .logo-word em { display: block; }
+  .logo img { height: 36px; }
   .header-inner { gap: .5rem; }
   .header-order { padding: .6rem .8rem; font-size: .8rem; }
 }
@@ -89,7 +88,7 @@ h3 { font-size: 1.25rem; margin: 0; }
 .hero-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .hero::after { content: ""; position: absolute; inset: 0; background: rgba(255,255,255,.72); }
 .hero-inner { position: relative; z-index: 1; text-align: center; padding: 3rem 1.25rem; }
-.hero-logo { width: min(560px, 82vw); height: auto; }
+.hero-logo { width: min(640px, 86vw); height: auto; }
 .hero-logo { display: block; margin: 0 auto; }
 .hero h1 { font-size: clamp(1.6rem, 3.6vw, 2.6rem); color: var(--blue-deep); margin: 1.25rem 0 .5rem; }
 .hero-sub { font-size: 1.1rem; color: var(--text); margin: 0; font-weight: 500; }
@@ -192,7 +191,7 @@ h3 { font-size: 1.25rem; margin: 0; }
 .site-footer a { color: var(--footer-text); }
 .footer-grid { display: grid; gap: 2rem; padding-top: 3rem; padding-bottom: 2rem; }
 @media (min-width: 860px) { .footer-grid { grid-template-columns: 1.2fr 1fr 1.2fr .8fr; } }
-.footer-logo { background: var(--white); border-radius: var(--radius); padding: 1rem; width: 220px; }
+.footer-logo { background: var(--white); border-radius: var(--radius); padding: 1rem 1.25rem; width: 260px; height: auto; }
 .footer-h { font-family: var(--sans); color: var(--white); font-size: .85rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; margin-bottom: .75rem; }
 .footer-links { list-style: none; margin: 0; padding: 0; display: grid; gap: .35rem; }
 .footer-base { display: flex; justify-content: space-between; gap: 1rem; padding-top: 1.25rem; padding-bottom: 1.5rem; border-top: 1px solid #383d3e; font-size: .85rem; }

@@ -25,7 +25,7 @@ npm run build   # production build
 - **Forms** (contact, catering request, job application with resume) post to `app/api/form/route.ts`, which emails them through Resend. Set `RESEND_API_KEY`, `FORMS_EMAIL_FROM` and `FORMS_EMAIL_TO` in Vercel; until then the forms ask guests to call.
 - **Google:** restaurant details (address, hours, menu, order link) and the menus are in the page as structured data. Only the production site can be indexed; Vercel previews are `noindex`.
 - **SEO:** the fixes from Owner.com's SEO report (Dec 11, 2026, `docs/seo/`) are built in: home headline and page titles name Oak Lawn, Dallas and the searches people make; every page has its own description, Open Graph and Twitter card (`src/lib/seo.ts`, sharing image `public/og.png`); every image has alt text; Featured dishes, Our Story, guest reviews and an FAQ (with FAQPage data) on the home page; AI crawlers are allowed and `/llms.txt` summarizes the restaurant.
-- **Brand:** logo and rooster icon from the brand files in `public/brand/`, illustrations cut from `Illustrations.ai` in `public/illustrations/`. Colors are only the ones from the current site and logo files, listed at the top of `app/globals.css`. Fonts: Baskervville (headings) and Inter (text), as on the current site.
+- **Brand:** the logo is the red rooster and blue wordmark from the Dec 2026 printed menu (Marco's choice), cut from the menu PDF into `public/brand/logo.png`, with the rooster alone as `public/brand/icon.png` and the favicon, illustrations cut from `Illustrations.ai` in `public/illustrations/`. Colors are only the ones from the current site and logo files, listed at the top of `app/globals.css`. Fonts: Baskervville (headings) and Inter (text), as on the current site.
 
 ## Before launch
 

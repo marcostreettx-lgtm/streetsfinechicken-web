@@ -8,7 +8,7 @@ export function Footer() {
       <div className="pattern-band" aria-hidden="true" />
       <div className="container footer-grid">
         <div>
-          <img src="/brand/logo.png" alt={SITE.name} width={220} height={157} className="footer-logo" />
+          <img src="/brand/logo.png" alt={SITE.name} width={2097} height={578} className="footer-logo" />
         </div>
         <div>
           <h2 className="footer-h">Visit</h2>

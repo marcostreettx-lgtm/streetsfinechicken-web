@@ -16,8 +16,7 @@ export function Header() {
     <header className="site-header">
       <div className="container header-inner">
         <Link href="/" className="logo" aria-label={`${SITE.name} home`}>
-          <img src="/brand/icon.png" alt="Street's Fine Chicken rooster icon" width={44} height={44} />
-          <span className="logo-word">Street&rsquo;s <em>Fine Chicken</em></span>
+          <img src="/brand/logo.png" alt="Street's Fine Chicken logo" width={2097} height={578} />
         </Link>
         <nav aria-label="Main">
           <ul className="nav">

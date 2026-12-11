@@ -25,7 +25,7 @@ export default function Home() {
       <section className="hero">
         <img className="hero-photo" src={HERO_PHOTO.src} alt={HERO_PHOTO.alt} fetchPriority="high" />
         <div className="hero-inner">
-          <img className="hero-logo" src="/brand/logo.png" alt={`${SITE.name} logo`} width={1600} height={1139} />
+          <img className="hero-logo" src="/brand/logo.png" alt={`${SITE.name} logo`} width={2097} height={578} />
           <h1>Southern Food &amp; Fried Chicken in Oak Lawn, Dallas</h1>
           <p className="hero-sub">Scratch-made comfort food, craft cocktails and weekend brunch on Cedar Springs Road.</p>
           <div className="btn-row">
