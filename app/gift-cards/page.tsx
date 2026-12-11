@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
+import { social } from "@/lib/seo.ts";
 import { SITE } from "@/data/site.ts";
 import { PageHero } from "@/components/PageHero.tsx";
 
 export const metadata: Metadata = {
   title: "Gift Cards",
-  description: "Buy a Street's Fine Chicken digital gift card or check your balance.",
+  description: "Buy a Street's Fine Chicken digital gift card for Southern food and fried chicken in Oak Lawn, Dallas, or check the balance on a gift card you already have.",
   alternates: { canonical: "/gift-cards" },
+  ...social("Gift Cards", "Buy a Street's Fine Chicken digital gift card for Southern food and fried chicken in Oak Lawn, Dallas, or check the balance on a gift card you already have.", "/gift-cards"),
 };
 
 export default function Page() {

@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
+import { social } from "@/lib/seo.ts";
 import { SITE } from "@/data/site.ts";
 import { PageHero } from "@/components/PageHero.tsx";
 
 export const metadata: Metadata = {
   title: "Website Accessibility",
+  description: "Street's Fine Chicken in Oak Lawn, Dallas is committed to an accessible website. Contact us to report a problem or request an accommodation online.",
   alternates: { canonical: "/accessibility" },
+  ...social("Website Accessibility", "Street's Fine Chicken in Oak Lawn, Dallas is committed to an accessible website. Contact us to report a problem or request an accommodation online.", "/accessibility"),
 };
 
 export default function Page() {

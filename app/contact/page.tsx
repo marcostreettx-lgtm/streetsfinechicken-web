@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { social } from "@/lib/seo.ts";
 import { SITE } from "@/data/site.ts";
 import { Hours } from "@/components/Hours.tsx";
 import { PageHero } from "@/components/PageHero.tsx";
@@ -6,9 +7,10 @@ import { SiteForm } from "@/components/SiteForm.tsx";
 import { MAP_EMBED } from "@/lib/map.ts";
 
 export const metadata: Metadata = {
-  title: "Contact",
-  description: "Find Street's Fine Chicken at 3857 Cedar Springs Rd. in Dallas, TX: hours, directions, phone and a contact form.",
+  title: "Contact, Hours & Directions",
+  description: "Street's Fine Chicken is at 3857 Cedar Springs Rd. in Oak Lawn, Dallas, TX 75219. Hours, directions, phone number and a contact form for questions.",
   alternates: { canonical: "/contact" },
+  ...social("Contact, Hours & Directions", "Street's Fine Chicken is at 3857 Cedar Springs Rd. in Oak Lawn, Dallas, TX 75219. Hours, directions, phone number and a contact form for questions.", "/contact"),
 };
 
 export default function Page() {

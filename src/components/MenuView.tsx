@@ -34,7 +34,7 @@ export function MenuView({ sections }: { sections: LiveSection[] }) {
             <ul className="menu-items">
               {s.items.map((i) => (
                 <li key={i.name} className={i.image ? "menu-item has-photo" : "menu-item"}>
-                  {i.image ? <img src={i.image} alt="" loading="lazy" width={96} height={96} /> : null}
+                  {i.image ? <img src={i.image} alt={i.name} loading="lazy" width={96} height={96} /> : null}
                   <div>
                     <div className="menu-item-head">
                       <h3>{i.name}</h3>

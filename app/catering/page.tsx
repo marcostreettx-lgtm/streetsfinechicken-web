@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { social } from "@/lib/seo.ts";
 import { SITE } from "@/data/site.ts";
 import { cateringMenu } from "@/lib/toast.ts";
 import { menuSchema } from "@/lib/schema.ts";
@@ -10,9 +11,10 @@ import { SiteForm } from "@/components/SiteForm.tsx";
 export const revalidate = 900;
 
 export const metadata: Metadata = {
-  title: "Catering",
-  description: "Street's Fine Chicken catering in Dallas: fried, herb roasted and peri peri chicken packages with sides and honey butter biscuits, bites by the dozen, sides, tea and sauces.",
+  title: "Fried Chicken Catering in Dallas",
+  description: "Fried chicken catering in Dallas from Street's Fine Chicken: chicken packages with two sides and honey butter biscuits, bites by the dozen, sides and sweet tea.",
   alternates: { canonical: "/catering" },
+  ...social("Fried Chicken Catering in Dallas", "Fried chicken catering in Dallas from Street's Fine Chicken: chicken packages with two sides and honey butter biscuits, bites by the dozen, sides and sweet tea.", "/catering"),
 };
 
 export default async function Page() {

@@ -6,9 +6,9 @@
 export const SITE = {
   name: "Street's Fine Chicken",
   url: "https://www.streetsfinechicken.com",
-  tagline: "Southern Comfort Food & Fried Chicken in Dallas",
+  tagline: "Southern Food & Fried Chicken in Oak Lawn, Dallas",
   description:
-    "Experience the best Southern comfort food in Dallas at Street's Fine Chicken. From our famous fried chicken to classic sides, view our menu and order online today!",
+    "Southern comfort food and fried chicken on Cedar Springs Rd. in Oak Lawn, Dallas. Scratch-made sides, craft cocktails and weekend brunch. Order online.",
   /** The brand's own colors, read from the current site and the logo files. No others are used. */
   colors: {
     blue: "#255E76",

@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
+import { social } from "@/lib/seo.ts";
 import { PageHero } from "@/components/PageHero.tsx";
 import { SiteForm } from "@/components/SiteForm.tsx";
 
 export const metadata: Metadata = {
-  title: "Careers",
-  description: "Join the team at Street's Fine Chicken in Dallas. Send us your resume.",
+  title: "Careers: Restaurant Jobs in Dallas",
+  description: "Restaurant jobs in Dallas at Street's Fine Chicken on Cedar Springs Rd. in Oak Lawn: kitchen, front of house and bar. Send us your resume to apply today.",
   alternates: { canonical: "/hiring" },
+  ...social("Careers: Restaurant Jobs in Dallas", "Restaurant jobs in Dallas at Street's Fine Chicken on Cedar Springs Rd. in Oak Lawn: kitchen, front of house and bar. Send us your resume to apply today.", "/hiring"),
 };
 
 export default function Page() {

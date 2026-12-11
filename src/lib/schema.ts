@@ -66,3 +66,11 @@ export function menuSchema(name: string, path: string, sections: { title: string
 
 /** Only the live site is shown to search engines; Vercel previews are hidden. */
 export const isProduction = () => process.env.VERCEL_ENV === "production";
+
+export function faqSchema(faq: { q: string; a: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+  };
+}

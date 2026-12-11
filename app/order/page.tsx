@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
+import { social } from "@/lib/seo.ts";
 import Link from "next/link";
 import { SITE, withUtm } from "@/data/site.ts";
 import { PageHero } from "@/components/PageHero.tsx";
 import { OrderButton } from "@/components/OrderButton.tsx";
 
 export const metadata: Metadata = {
-  title: "Order Online",
-  description: "Order Street's Fine Chicken online for pickup from Cedar Springs Rd. in Dallas, or get it delivered.",
+  title: "Order Fried Chicken Online",
+  description: "Order Street's Fine Chicken online for pickup from Cedar Springs Rd. in Oak Lawn, Dallas, or get Southern food and fried chicken delivered to your door.",
   alternates: { canonical: "/order" },
+  ...social("Order Fried Chicken Online", "Order Street's Fine Chicken online for pickup from Cedar Springs Rd. in Oak Lawn, Dallas, or get Southern food and fried chicken delivered to your door.", "/order"),
 };
 
 export default function Page() {
