@@ -1,0 +1,377 @@
+old_url,old_page_type,new_path,action,notes
+https://www.streetsfinechicken.com,page,/,keep (same URL),Home
+https://www.streetsfinechicken.com/catering,page,/catering,keep (same URL),Catering menu and request form
+https://www.streetsfinechicken.com/contact,page,/contact,keep (same URL),
+https://www.streetsfinechicken.com/gift-cards,page,/gift-cards,keep (same URL),
+https://www.streetsfinechicken.com/hiring,page,/hiring,keep (same URL),Careers page keeps its address
+https://www.streetsfinechicken.com/menu-cedar-springs,page,/menu,301,Main menu page
+https://www.streetsfinechicken.com/online-ordering-catering,page,/catering,301,Popmenu catering ordering
+https://www.streetsfinechicken.com/order-online,page,/order,301,Broken Popmenu ordering page; /order sends guests to Toast
+https://www.streetsfinechicken.com/photo-gallery,page,/,301,Blank gallery page; the dish photos are on the home page
+https://www.streetsfinechicken.com/streets-fine-chicken-catering,page,/catering,301,Blank Popmenu page
+https://www.streetsfinechicken.com/reviews,page,/,301,"Popmenu review giveaway page, not carried over"
+https://www.streetsfinechicken.com/menus/bar-menu,popmenu menu,/menu/bar,301,Bar menu
+https://www.streetsfinechicken.com/menus/brunch-menu,popmenu menu,/menu/brunch,301,Brunch menu
+https://www.streetsfinechicken.com/menus/cedar-springs-brunch-toast,popmenu menu,/menu/brunch,301,Brunch menu
+https://www.streetsfinechicken.com/menus/cedar-springs-food-toast,popmenu menu,/menu,301,Food menu
+https://www.streetsfinechicken.com/menus/forest-lane-food-toast,popmenu menu,/menu,301,Closed Forest Lane store's food menu
+https://www.streetsfinechicken.com/menus/main-menu,popmenu menu,/menu,301,Older copy of the food menu
+https://www.streetsfinechicken.com/menus/streets-fine-chicken-catering,popmenu menu,/catering,301,Catering menu
+https://www.streetsfinechicken.com/menus/the-bar-toast,popmenu menu,/menu/bar,301,Bar menu
+https://www.streetsfinechicken.com/popmenu-catering/cedar-springs,page,/catering,301,Popmenu catering ordering
+https://www.streetsfinechicken.com/popmenu-catering/cedar-springs/menus/streets-fine-chicken-catering,page,/catering,301,Popmenu catering menu
+https://www.streetsfinechicken.com/items/2-tenders,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/3-tenders,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/4-biscuit,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/4-tenders,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/6oz-breast,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/adios-mofo,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/amaretto,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/amaretto-sour,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/american-sparkling,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/angel-envy,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/aperol,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/aperol-spritz,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/apple-cabbage-slaw,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/apple-fritters-3-with-caramel-sauce,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/appletini,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/arnold-palmer,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/austin-east-cider,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/aviation,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/bacardi,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/bacon-deviled-eggs,dish page,/menu/brunch,301,Brunch dish
+https://www.streetsfinechicken.com/items/barrel-aged-old-fashioned,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/bbq,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/bella-prosecco,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/bird-sauce,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/biscuit,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/biscuits-and-gravy,dish page,/menu/brunch,301,Brunch dish
+https://www.streetsfinechicken.com/items/biscuit-sliders,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/blackened-catfish,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/black-eyed-peas,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/black-russian,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/bloody-mary,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/blue-curacao,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/bombay-sapphire,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/boneless-breasts,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/boneless-thighs,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/bourbon-pecan-pie-5d1013b9,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/bourbon-pecan-pie-78522b14,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/bourbon-sriracha-glazed-meatloaf,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/bourbon-sriracha-meat-loaf,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/brandy,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/bread-pudding,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/breakfast-burrito,dish page,/menu/brunch,301,Brunch dish
+https://www.streetsfinechicken.com/items/breakfast-potatoes,dish page,/menu/brunch,301,Brunch dish
+https://www.streetsfinechicken.com/items/breast-quarter,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/breasts,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/brie-mac-and-cheese-2,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/brioche-bread-pudding,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/brioche-french-toast,dish page,/menu/brunch,301,Brunch dish
+https://www.streetsfinechicken.com/items/brunch-bloody-mary,dish page,/menu/brunch,301,Brunch drink
+https://www.streetsfinechicken.com/items/brunch-burger,dish page,/menu/brunch,301,Brunch dish
+https://www.streetsfinechicken.com/items/brunch-carafe,dish page,/menu/brunch,301,Brunch drink
+https://www.streetsfinechicken.com/items/brunch-mimosa,dish page,/menu/brunch,301,Brunch drink
+https://www.streetsfinechicken.com/items/btl-coors-light-light-lager,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/btl-east-cider,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/btl-house-spakrling,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/btl-lone-star-16-oz-lager,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/btl-mich-ultra,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/btl-prosecco,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/btl-shiner-bock,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/buffalo-trace-2,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/bulleit-bourban,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/buttered-green-beans,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/buttermilk-chicken-fried-steak,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/buttermilk-ranch,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/cajun-cream-corn,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/cajun-cream-corn-07389e85,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/california-blend,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/calypso-coconut,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/campari-387cf83a,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/candy-crush,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/carajillo,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/carousel-brut-sparkling-split,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/catfish-and-grits,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/catfish-filet,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/chalk-hill-chard-btl,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/chandon,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/chickarones,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/chicken-and-dumplings,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/chicken-and-waffle-2,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/chicken-and-waffles,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/chicken-fried-bacon,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/chicken-fried-chicken,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/chicken-fried-chicken-breast,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/chicken-fried-gizzards,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/chicken-fried-ribeye,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/chicken-fried-ribeye-and-eggs,dish page,/menu/brunch,301,Brunch dish
+https://www.streetsfinechicken.com/items/chicken-fried-steak,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/chicken-n-dumplings,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/chicken-salad-mix,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/chicken-salad-sandwich,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/chicken-tender,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/clos-du-bois-cab,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/coca-cola,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/collard-greens,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/coors-light,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/corralejo-reposado,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/cosmopolitan,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/cream-gravy,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/crispy-chicken-sandwich,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/crown-royal-2,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/dallas-martini,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/d-eagle,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/deep-eddy-lemonade-vodka,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/deep-eddy-peach,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/deep-eddy-sweet-tea-4,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/dewers-white,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/dft-aluminum-cowboy-lager,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/dft-ipa,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/dft-modelo-especial,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/diet-coke,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/dock-of-the-bay,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/dolly-pardon,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/don-julio,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/double-breast-quarter,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/double-brunch-burger,dish page,/menu/brunch,301,Brunch dish
+https://www.streetsfinechicken.com/items/double-leg-quarter,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/dr-pepper,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/dublin-old-fashioned,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/eagle-salad,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/e-and-j-brandy-vs,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/ecco-domani-pinot-grigio,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/ecco-domani-pinot-grigio-btl,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/egg,dish page,/menu/brunch,301,Brunch dish
+https://www.streetsfinechicken.com/items/el-jimador,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/espresso-martini,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/evan-williams-bonded,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/fireball,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/flavored-tea,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/franciscan-cab,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/frangelico,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/french-75,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/french-fried-breast-quarter,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/french-fried-chicken-all-dark-2,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/french-fried-chicken-all-white-2,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/french-fried-chicken-mixed-2,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/french-fried-leg-quarter,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/french-fries,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/fresh-fruit,dish page,/menu/brunch,301,Brunch dish
+https://www.streetsfinechicken.com/items/fresh-jalapenos,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/fried-catfish,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/fried-green-tomato,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/fried-green-tomatoes,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/fried-jumbo-tenders,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/fritter,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/frose,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/frose-9ba65fbe,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/frozen-skinny-margarita,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/garlic-green-beans,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/gimlet,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/gl-house-spakrling,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/gl-prosecco,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/gran-marnier,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/green-tea-shot,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/grey-goose-6,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/grilled-breast,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/grilled-chicken-tenderloins,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/grilled-thigh,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/gulf-shrimp-and-grits,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/half-bird,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/half-fried-chicken,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/half-life-ipa,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/half-roasted-chicken,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/hells-chicken,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/hells-chicken-sandwich,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/hendricks-87e37932,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/hen-house,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/hen-house-salad,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/herb-roasted-and-toasted-chicken,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/herb-roasted-chicken-all-dark-2,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/herb-roasted-chicken-all-white-2,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/herb-roasted-chicken-mixed,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/hess-chardonnay,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/hess-chardonnay-btl,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/hess-pinot-noir,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/honey-butter-biscuiits,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/honey-lemon-pepper-brussel-sprouts,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/honey-mustard,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/hop-and-sting-ipa,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/hopt-and-sting-aluminum-cowboy-lager,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/hot-toddy,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/house-cabernet-sauvignon,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/house-chardonnay,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/house-fries,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/house-sauvignon-blanc,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/ice-tea,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/irish-coffee,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/iron-wolf,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/jack-daniels-2,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/jalapeno-cream-gravy,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/jalapeno-ranch,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/jameson-2,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/johnnie-walker-black-12,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/jumbo-chicken-tender,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/kahlua,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/kettle-one-6,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/kettle-one-citron-6,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/kids-brie-mac-and-cheese-meal,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/kids-tender-meal,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/leg-quarter,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/legs-and-thighs,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/lemonade,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/lemon-drop-martini,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/lemon-drop-shot,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/little-devil,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/little-devils,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/lonestar,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/lonestar-16oz,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/long-island-iced-tea,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/macallan-12-yr-double-cask,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/makers-mark,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/malibu-2,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/manhattan,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/margarita,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/margarita-top-shelf,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/martini,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/mashed-potatoes,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/mashed-potatoes-and-cream-gravy,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/mashed-potatoes-loaded,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/meat-loaf,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/mexican-candy-shot,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/mexpresso-martini,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/michelada,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/michelob-ultra,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/mimosas,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/mocktail,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/modelo-especial,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/mojito,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/moscow-mule,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/negroni,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/old-fashion,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/old-vine-zifandel,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/ole-smoky-peach-moonshine,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/painted-donkey-blanco,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/painted-donkey-repasado,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/pair-of-thighs,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/paloma,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/palomino-flat-creek-btl,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/pearl,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/peri-peri-breast,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/peri-peri-chicken-breasts-2,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/peri-peri-sauce,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/peri-peri-thigh,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/per-peri-chicken-thighs,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/persephone,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/pickled-jalapenos,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/pimiento-cheese-fritters,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/pinot-grigio,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/pinot-gris,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/pinot-noir,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/pork-chop,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/puffed-chicken-pot-pie,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/ranch,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/ranch-water,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/rayu-mezcal,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/remy-martin-v-s-o-p,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/revolver-blood-and-honey,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/rittenhouse-2,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/riverboat-sipper,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/root-beer,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/rosato,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/rotater,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/rumchata,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/sangria,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/sauce-flight,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/sauvignon-blanc,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/shiner-bock,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/show-bird,dish page,/menu/brunch,301,Brunch dish
+https://www.streetsfinechicken.com/items/shrimp-and-grits,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-buffalo-sauce,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-d-eagle,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-hen-house,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-hot-jelly,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-of-apple-butter,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-of-bacon,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-of-bbq,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-of-bleu-cheese-dressing,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-of-blue-cheese-olives,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-of-cream-gravy,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-of-garlic-cilantro,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-of-honey-butter,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-of-jalapeno-gravy,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-of-jalapeno-ranch,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-of-meatloaf-sauce,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-of-nashville-hot-sauce,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-of-olives,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-of-peri-peri,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-of-pickles,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-of-ranch,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-of-remoulade-sauce,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-of-smoked-maple-dijon,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-of-tabasco-jam,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/side-peanut-butter,dish page,/menu/brunch,301,Brunch dish
+https://www.streetsfinechicken.com/items/side-wedge,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/single-waffle,dish page,/menu/brunch,301,Brunch dish
+https://www.streetsfinechicken.com/items/sin-killer-breast,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/sin-killer-thighs,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/sin-killer-thigh-sandwich,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/sin-killer-thigh-sandwich-53a5d0cc,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/slice-ham,dish page,/menu/brunch,301,Brunch dish
+https://www.streetsfinechicken.com/items/slice-of-bacon,dish page,/menu/brunch,301,Brunch dish
+https://www.streetsfinechicken.com/items/slice-of-texas-toast,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/small-entree-salad,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/smash-the-like,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/smoked-maple-dijon,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/smoked-maple-dijon-2,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/southern-collard-greens,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/southwestern-black-eyed-peas,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/sprite,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/staycation,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/steak-and-eggs,dish page,/menu/brunch,301,Brunch dish
+https://www.streetsfinechicken.com/items/st-elder,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/strawberry-velvet-french-toast,dish page,/menu/brunch,301,Brunch dish
+https://www.streetsfinechicken.com/items/studio-miraval-rose-btl,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/studio-miraval-rose-gl,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/succotash,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/super-texan-flat-creek-cab-btl,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/sweet-tea,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/tabasco-agave-jam,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/tabasco-cheddar-goat-cheese-grits,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/tabasco-cheddar-grits-2,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/tabasco-cheddar-grits-a86ed64f,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/tanqueray-5,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/tea,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/templeton-2,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/temptress-milk-stout,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/tequila-sunrise,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/that-tea,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/the-barrel-aged,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/the-chop,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/the-hotscotch,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/the-hotscotch-old-fashioned,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/the-sanchita,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/three-drum-stick-special,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/titos-6,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/top-shelf-casamigos-blanco,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/top-shelf-patron-blanco,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/traditional-french-toast,dish page,/menu/brunch,301,Brunch dish
+https://www.streetsfinechicken.com/items/watermelon-liquor,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/wedge,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/items/weller,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/well-gin-3,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/well-rum-2,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/well-tequila-2,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/well-vodka-2,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/well-whiskey-2,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/whiskey-sour,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/white-choc-espresso-martini,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/white-haven-sauv-blanc-btl,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/white-haven-sauv-blanc-gl,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/white-russian,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/white-tea-shot,dish page,/menu/bar,301,Drink
+https://www.streetsfinechicken.com/items/whole-roasted-chicken,dish page,/menu,301,Dish
+https://www.streetsfinechicken.com/accessibility,page,/accessibility,keep (same URL),Not in the sitemap but linked from every page
+https://www.streetsfinechicken.com/popmenu-order,page,/order,301,Where /order-online used to forward
+https://www.streetsfinechicken.com/popmenu-catering,page,/catering,301,Popmenu catering ordering
