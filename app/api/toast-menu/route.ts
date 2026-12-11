@@ -2,13 +2,12 @@ import { NextResponse } from "next/server";
 import { menuOutline } from "@/lib/toast.ts";
 
 /**
- * Shows which Toast menus exist and which site page each one feeds (names only, no prices).
- * For checking the setup after the Toast keys are added. Answers on preview deployments
- * and local development only, never on the live site.
+ * Shows whether Toast is connected: which Toast menus exist and which site page each one
+ * feeds (menu and group names only, no prices, no keys). Open /api/toast-menu after adding
+ * the Toast keys in Vercel to check the setup. Kept out of search results.
  */
 export const dynamic = "force-dynamic";
 
 export async function GET() {
-  if (process.env.VERCEL_ENV === "production") return new NextResponse("Not found", { status: 404 });
-  return NextResponse.json(await menuOutline());
+  return NextResponse.json(await menuOutline(), { headers: { "X-Robots-Tag": "noindex", "Cache-Control": "no-store" } });
 }
